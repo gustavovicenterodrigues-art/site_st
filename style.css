@@ -15,8 +15,8 @@ body {
   background-color: #121212;
   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   color: #fff;
-  border: 5px solid #9b59b6; /* borda roxa */
-  outline: 5px solid #00bcd4; /* borda azul por fora */
+  border: 5px solid #9b59b6;
+  outline: 5px solid #00bcd4;
   background-image: url('./49227911-raios-do-neon-luz-dentro-a-escuro-neon-figuras-fumaca-fundo-do-esvaziar-etapa-mostrar-abstrato-sombrio-fundo-foto.jpg');
   background-repeat: no-repeat;
   background-position: center;
@@ -44,6 +44,10 @@ body {
   gap: 30px;
 }
 
+.navbar li {
+  display: inline;
+}
+
 /* Estilo de botão menu */
 .botao-link {
   color: #FFFFFF;
@@ -59,6 +63,19 @@ body {
 .botao-link:hover {
   background-color: #0056b3;
   color: #ff4081;
+}
+
+/* Botão hambúrguer */
+.menu-toggle {
+  display: none;
+  background-color: transparent;
+  border: none;
+  color: white;
+  font-size: 2rem;
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  cursor: pointer;
 }
 
 /* Seções */
@@ -111,7 +128,7 @@ main {
   margin-top: 15px;
   color: rgba(255, 255, 255, 0.9);
   line-height: 1.6;
-  display: none; /* começa escondido */
+  display: none;
 }
 
 /* Rodapé */
@@ -145,18 +162,34 @@ footer {
   list-style-position: inside;
   list-style-type: disc;
 }
-/* Responsividade para telas menores (ex: celulares) */
-@media (max-width: 768px) {
 
+/* ============================= */
+/* RESPONSIVO PARA CELULARES 🟣 */
+/* ============================= */
+
+@media (max-width: 768px) {
   body {
     border-width: 3px;
     outline-width: 3px;
-    text-align: left; /* melhor leitura no celular */
+    text-align: left;
+  }
+
+  .menu-toggle {
+    display: block;
   }
 
   .navbar ul {
     flex-direction: column;
-    gap: 15px;
+    gap: 10px;
+    display: none;
+    margin-top: 60px;
+    background-color: rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    border-radius: 10px;
+  }
+
+  .navbar ul.active {
+    display: flex;
   }
 
   .botao-link {
@@ -188,10 +221,6 @@ footer {
     margin: 0.5rem;
     font-size: 1rem;
     text-align: left;
-  }
-
-  .conteudo__lista {
-    margin-left: 1rem;
   }
 
   footer {
