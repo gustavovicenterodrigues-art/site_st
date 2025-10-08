@@ -1,4 +1,5 @@
 // Alterna conteúdo "Ver mais / Ver menos"
+
 document.querySelectorAll('.toggle-content').forEach(button => {
   button.addEventListener('click', () => {
     const content = button.nextElementSibling;
@@ -8,6 +9,7 @@ document.querySelectorAll('.toggle-content').forEach(button => {
     } else {
       content.style.display = "block";
       button.innerHTML = "Ver menos";
+      
     }
   });
 });
