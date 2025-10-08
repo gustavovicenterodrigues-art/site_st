@@ -13,7 +13,7 @@ html {
 /* Fundo */
 body {
   background-color: #121212;
-  font-family: 'Arial', sans-serif;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
   color: #fff;
   border: 5px solid #9b59b6; /* borda roxa */
   outline: 5px solid #00bcd4; /* borda azul por fora */
@@ -21,6 +21,8 @@ body {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  line-height: 1.8;
+  text-align: justify;
 }
 
 /* Navbar */
@@ -92,7 +94,7 @@ main {
   border: none;
   padding: 12px 25px;
   border-radius: 30px;
-  font-size: 1.1rem;
+  font-size: 1.5rem;
   cursor: pointer;
   transition: all 0.3s ease;
   box-shadow: 0 4px 15px rgba(0, 188, 212, 0.5);
@@ -142,4 +144,58 @@ footer {
   margin-left: 1rem;
   list-style-position: inside;
   list-style-type: disc;
+}
+/* Responsividade para telas menores (ex: celulares) */
+@media (max-width: 768px) {
+
+  body {
+    border-width: 3px;
+    outline-width: 3px;
+    text-align: left; /* melhor leitura no celular */
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .botao-link {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+  }
+
+  main {
+    padding: 20px 10px;
+  }
+
+  .content-section {
+    margin: 20px 0;
+    padding: 15px;
+  }
+
+  .content-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .toggle-content {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 10px;
+  }
+
+  .conteudo__titulo,
+  .conteudo__texto {
+    margin: 0.5rem;
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .conteudo__lista {
+    margin-left: 1rem;
+  }
+
+  footer {
+    padding: 10px;
+    font-size: 0.9rem;
+  }
 }
